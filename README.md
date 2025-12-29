@@ -72,6 +72,8 @@ Model compression techniques such as pruning, quantization, and knowledge distil
 
 ## Results and Discussion
 
+
+
 We trained TinyBERT and DistilBERT models to classify emails as either spam or not spam. The training process involved fine-tuning the pre-trained models on our labeled email dataset. The dataset was split in an 80/20 ratio into training and test (validation) sets to monitor the models' performance and prevent overfitting.
 
 ### TinyBERT

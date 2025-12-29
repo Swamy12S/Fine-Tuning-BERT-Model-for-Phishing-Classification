@@ -9,4 +9,4 @@ email_text = "Subject: buy viagra now, special offer!"
 response = requests.post(url, json={'text': email_text})
 
 # Print the prediction result
-print(response.json())  # Should print {"prediction": "Spam"}
+print(response.json())  #  print {"prediction": "Spam"}

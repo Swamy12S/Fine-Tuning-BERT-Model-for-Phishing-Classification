@@ -18,7 +18,7 @@ def predict(text):
     prediction = torch.argmax(outputs.logits, dim=1)
     return "Spam" if prediction.item() == 1 else "Ham"
 
-# Flask routes
+# Flask routes 
 @app.route('/')
 def home():
     return render_template('index.html')
